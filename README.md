@@ -23,13 +23,18 @@ A free adventure game for children and families. You walk beside Jesus through t
 
 ## How to play
 
-- Arrow keys to walk, Space to talk. On a phone or tablet, use the arrow pad or tap where to go.
-- Choose a boy or girl, a name, and the hero's look.
+- Choose your traveller, then pick any chapter on the journey map. All twelve are open.
+- On a phone or tablet, drag the joystick to walk and tap the round button to talk or help, or tap where to go. On a computer, use the arrow keys and Space.
 - There is no game over. A wrong choice brings gentle guidance from Jesus, and good choices earn kindness stars.
 - Three little sparrows hide in every chapter. Can you find all 36?
-- Your journey saves by itself. Press **Continue** to carry on, or open the **Journey map** to replay any chapter you have finished.
-- Jesus' words are collected in a verse journal. Finish the road to get a certificate you can print.
+- Your journey saves by itself. Press **Continue** to carry on.
+- Music changes with every scene and mood.
+- Jesus' words are collected in a verse journal. Finish the road to get a certificate you can save as a picture.
 - Quotes follow the NIV, shortened in a few places.
+
+## Help
+
+- [Help](https://kate1819.github.io/travel-with-jesus/support.html) · [Privacy policy](https://kate1819.github.io/travel-with-jesus/privacy.html)
 
 ## Files
 
